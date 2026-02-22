@@ -1,0 +1,5 @@
+{
+  "name": "CLT - Dr. Tradução",
+  "description": "Um tradutor profissional com suporte para mais de 100 idiomas, alimentado por IA.",
+  "requestFramePermissions": ["microphone"]
+}
